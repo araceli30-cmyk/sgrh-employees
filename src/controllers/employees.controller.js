@@ -1,6 +1,4 @@
 const pool = require('../config/db');
-
-// GET /api/employees?q=&gender=&dept=&page=1&limit=20
 exports.listar = async (req, res, next) => {
   try {
     const page = Math.max(parseInt(req.query.page) || 1, 1);
@@ -44,7 +42,6 @@ exports.listar = async (req, res, next) => {
   } catch (err) { next(err); }
 };
 
-// GET /api/employees/:id  (detalle + asignación actual)
 exports.detalle = async (req, res, next) => {
   try {
     const id = parseInt(req.params.id);
@@ -65,7 +62,6 @@ exports.detalle = async (req, res, next) => {
   } catch (err) { next(err); }
 };
 
-// GET /api/employees/:id/historial  (títulos y salarios)
 exports.historial = async (req, res, next) => {
   try {
     const id = parseInt(req.params.id);

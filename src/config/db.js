@@ -9,7 +9,7 @@ const pool = mysql.createPool({
   database: process.env.DB_NAME,
   waitForConnections: true,
   connectionLimit: 10,
-  dateStrings: true // fechas como texto 'YYYY-MM-DD', sin problemas de zona horaria
+  dateStrings: true
 });
 
 module.exports = pool;

@@ -21,12 +21,12 @@ app.use('/api/departments', require('./routes/departments.routes'));
 app.use('/api/incidencias', require('./routes/incidencias.routes'));
 app.use('/api/dashboard', require('./routes/dashboard.routes'));
 
-// 404 para rutas de API inexistentes
+
 app.use('/api', (req, res) => {
   res.status(404).json({ ok: false, mensaje: 'Ruta no encontrada' });
 });
 
-// Manejo centralizado de errores
+
 app.use((err, req, res, next) => {
   console.error(err);
   res.status(500).json({ ok: false, mensaje: 'Error interno del servidor', detalle: err.message });
