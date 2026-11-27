@@ -125,4 +125,4 @@ Frontend (`public/`) -> Rutas (`routes/`) -> Controladores (`controllers/`) -> P
 
 ## Autor
 
-- Nombre: Araceli Méndez
+- Nombre: Araceli Méndez Torres
